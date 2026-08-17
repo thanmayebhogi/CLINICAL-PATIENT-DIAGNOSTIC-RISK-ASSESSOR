@@ -1,0 +1,70 @@
+{
+  "best_model": "Random Forest",
+  "selection_score": 0.8888,
+  "why_selected": "Highest combined selection score; the score weights Recall most heavily (35%) because missing a diabetic patient is the costliest error in this healthcare setting, then Precision (25%), F1 (20%), ROC-AUC (10%) and Accuracy (10%).",
+  "metrics": {
+    "Accuracy": 0.959074362974519,
+    "Precision": 0.8765149254514751,
+    "Recall": 0.8654475684438427,
+    "F1-Score": 0.8708762274205147,
+    "ROC-AUC": 0.9668278752493809,
+    "Recall (Diabetes)": 0.7517688679245284
+  },
+  "all_models": [
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.9591,
+      "Precision": 0.8765,
+      "Recall": 0.8654,
+      "F1-Score": 0.8709,
+      "ROC-AUC": 0.9668,
+      "Recall (Diabetes)": 0.7518,
+      "Selection Score": 0.8888,
+      "Training Samples": 76916
+    },
+    {
+      "Model": "K-Nearest Neighbors",
+      "Accuracy": 0.9596,
+      "Precision": 0.927,
+      "Recall": 0.8058,
+      "F1-Score": 0.8542,
+      "ROC-AUC": 0.8999,
+      "Recall (Diabetes)": 0.6191,
+      "Selection Score": 0.8706,
+      "Training Samples": 76916
+    },
+    {
+      "Model": "Support Vector Machine",
+      "Accuracy": 0.9557,
+      "Precision": 0.9058,
+      "Recall": 0.7976,
+      "F1-Score": 0.8414,
+      "ROC-AUC": 0.9647,
+      "Recall (Diabetes)": 0.6055,
+      "Selection Score": 0.8659,
+      "Training Samples": 30000
+    },
+    {
+      "Model": "Decision Tree",
+      "Accuracy": 0.9509,
+      "Precision": 0.8446,
+      "Recall": 0.8548,
+      "F1-Score": 0.8496,
+      "ROC-AUC": 0.8552,
+      "Recall (Diabetes)": 0.7382,
+      "Selection Score": 0.8609,
+      "Training Samples": 76916
+    },
+    {
+      "Model": "Logistic Regression",
+      "Accuracy": 0.8846,
+      "Precision": 0.7062,
+      "Recall": 0.8821,
+      "F1-Score": 0.7533,
+      "ROC-AUC": 0.9601,
+      "Recall (Diabetes)": 0.8791,
+      "Selection Score": 0.8204,
+      "Training Samples": 76916
+    }
+  ]
+}
